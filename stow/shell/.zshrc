@@ -8,8 +8,8 @@ if command -v mise >/dev/null 2>&1; then
   eval "$(mise activate zsh)"
 fi
 
-if [ -x "$HOME/.local/bin/starship" ]; then
-  eval "$("$HOME/.local/bin/starship" init zsh)"
+if command -v starship >/dev/null 2>&1; then
+  eval "$(starship init zsh)"
 fi
 
 # pnpm
@@ -22,7 +22,3 @@ esac
 
 # Browser-Use
 export PATH="$HOME/.browser-use-env/bin:$HOME/.local/bin:$PATH"
-
-# >>> oh-my-opencode-slim background subagents >>>
-export OPENCODE_EXPERIMENTAL_BACKGROUND_SUBAGENTS=true
-# <<< oh-my-opencode-slim background subagents <<<

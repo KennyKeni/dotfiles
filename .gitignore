@@ -31,7 +31,6 @@ build/
 
 # Generated app state.
 **/.config/zed/prompts/
-**/.config/opencode/node_modules/
 
 # Codex/agent skill folders must remain normal files in their app-managed
 # locations. Symlinked SKILL.md files are not reliably registered by Codex.
@@ -42,4 +41,3 @@ stow/claude/
 # intentionally tracks the global Codex instructions.
 !stow/codex/.codex/
 !stow/codex/.codex/AGENTS.md
-!stow/opencode/.config/opencode/AGENTS.md

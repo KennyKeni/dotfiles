@@ -9,12 +9,10 @@ their real home-relative paths preserved, then Stow symlinks them into
 ## Layout
 
 - `stow/`: symlinked config packages.
-- `stow/skills/.agents/.skill-lock.json`: global `npx skills` source tracking.
-- `Brewfile`: Homebrew formulae and casks for restore.
+- `Brewfile`: development formulae and casks only. Keep personal apps out.
 - `packages/pnpm-globals.txt`: globally installed pnpm tools.
-- `Taskfile.yml`: restore packages, link config, install tools, and restore global skills.
+- `Taskfile.yml`: restore packages, link config and install tools.
 - `docs/secrets.md`: what must stay out of Git.
-- `docs/apps.md`: app restore notes for non-Brew-managed apps.
 
 ## Not Stowed
 
@@ -22,8 +20,8 @@ Codex/agent skill folders, such as `~/.agents/skills` and `~/.claude/skills`,
 are intentionally not managed by Stow here. Skill files should be installed with
 `npx skills` so each app sees normal files in its own app-managed location.
 
-The native global skills lock, `~/.agents/.skill-lock.json`, is shared through
-dotfiles. Restore global skills from that lock with `task skills:restore-global`.
+Skill sources and the restore workflow live in `KennyKeni/skills`. The native
+global lock, `~/.agents/.skill-lock.json`, stays untracked on each machine.
 
 ## Common Commands
 
@@ -43,12 +41,6 @@ Link a subset:
 
 ```sh
 task link -- shell git zed
-```
-
-Restore global skills from the native global lock:
-
-```sh
-task skills:restore-global
 ```
 
 Restore packages:
@@ -79,5 +71,3 @@ source:
 ```sh
 npx skills update -g -y
 ```
-
-After changing global skill installs, commit the updated native global lock.

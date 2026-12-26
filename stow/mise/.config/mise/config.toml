@@ -2,7 +2,17 @@
 actionlint = "latest"
 aws-cli = { version = "latest", symlink_bins = "true" }
 bun = "1.3.14"
+"cargo:bacon" = "latest"
+"cargo:cargo-nextest" = "latest"
 gh = "latest"
+"github:can1357/oh-my-pi" = "latest"
 glab = "latest"
-node = "lts"
+node = "26.5.0"
+pnpm = "11.17.0"
+rust = { version = "latest", profile = "default", components = ["rust-analyzer", "rust-src"] }
+sccache = "latest"
+starship = "latest"
 task = "3.50.0"
+
+[settings]
+minimum_release_age_excludes = ["github:can1357/oh-my-pi"]

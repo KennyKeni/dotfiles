@@ -3,10 +3,10 @@
 	name = Kenny Lin
 	useConfigOnly = true
 [core]
-	excludesfile = /Users/keni/.config/git/ignore
+	excludesfile = ~/.config/git/ignore
 [credential "https://github.com"]
 	helper = 
-	helper = !/Users/keni/.local/share/mise/installs/gh/latest/gh_2.96.0_macOS_arm64/bin/gh auth git-credential
+	helper = !\"$HOME/.local/share/mise/shims/gh\" auth git-credential
 [credential "https://gist.github.com"]
 	helper = 
-	helper = !/Users/keni/.local/share/mise/installs/gh/latest/gh_2.96.0_macOS_arm64/bin/gh auth git-credential
+	helper = !\"$HOME/.local/share/mise/shims/gh\" auth git-credential

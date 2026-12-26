@@ -36,13 +36,6 @@
     "metrics": false
   },
   "agent_servers": {
-    "opencode": {
-      "default_config_options": {
-        "mode": "build",
-        "model": "ollama-cloud/kimi-k2.7-code"
-      },
-      "type": "registry"
-    },
     "claude-acp": {
       "type": "registry"
     },
