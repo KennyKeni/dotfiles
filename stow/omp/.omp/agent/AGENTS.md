@@ -22,6 +22,7 @@
 
 - Start with `.local/INDEX.md` when present. Never track `.local/`.
 - Keep `AGENTS.md` and `CLAUDE.md` globally ignored. Make exceptions per repository.
+- Use one worktree per issue, with a branch like `235-short-topic`. Remove it after merge once nothing in it is still needed.
 - Omit AI attribution, signatures and provenance trailers unless requested.
 
 # Services
