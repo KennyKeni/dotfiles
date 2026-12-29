@@ -12,6 +12,7 @@ their real home-relative paths preserved, then Stow symlinks them into
 - `Brewfile`: development formulae and casks only. Keep personal apps out.
 - `packages/pnpm-globals.txt`: globally installed pnpm tools.
 - `Taskfile.yml`: restore packages, link config and install tools.
+- `vps/`: container that runs T3 Code on a Linux server.
 - `docs/secrets.md`: what must stay out of Git.
 
 ## Not Stowed

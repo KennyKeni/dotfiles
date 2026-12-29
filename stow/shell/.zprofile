@@ -4,6 +4,9 @@
 source ~/.orbstack/shell/init.zsh 2>/dev/null || :
 
 
+# Everything below is macOS only.
+[[ "$OSTYPE" == darwin* ]] || return 0
+
 # Added by Toolbox App
 export PATH="$PATH:$HOME/Library/Application Support/JetBrains/Toolbox/scripts"
 

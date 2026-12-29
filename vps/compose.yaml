@@ -1,0 +1,15 @@
+# No ports, public domain or Docker socket on purpose. See vps/README.md.
+services:
+  t3:
+    build:
+      context: ..
+      dockerfile: vps/Dockerfile
+    restart: unless-stopped
+    cpus: 4
+    mem_limit: 12g
+    shm_size: 1g
+    volumes:
+      - home:/home/agent
+
+volumes:
+  home:

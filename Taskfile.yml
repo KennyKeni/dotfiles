@@ -37,6 +37,24 @@ tasks:
         task pnpm:globals
         BASH
 
+  bootstrap:vps:
+    desc: Install mise tools, links, and pnpm globals on a Linux host. Skips Homebrew.
+    cmds:
+      - task: link:vps
+      - mise install --yes
+      - task: pnpm:globals
+        vars:
+          # Agents on the host must not be able to control deployments.
+          SKIP: "@dokploy/cli"
+
+  link:vps:
+    desc: Link only the Stow packages that work on Linux.
+    cmds:
+      - task: _stow
+        vars:
+          DRY_RUN: "0"
+          STOW_ARGS: git js mise shell terminal
+
   link:
     desc: Back up conflicting files and link Stow packages. Pass package names after --.
     cmds:
@@ -70,6 +88,7 @@ tasks:
         while IFS= read -r package || [ -n "$package" ]; do
           case "$package" in
             ""|\#*) continue ;;
+            "{{.SKIP | default "#"}}") continue ;;
           esac
 
           pnpm add -g "$package"
