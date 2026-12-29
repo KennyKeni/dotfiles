@@ -46,6 +46,12 @@ tasks:
         vars:
           # Agents on the host must not be able to control deployments.
           SKIP: "@dokploy/cli"
+      - task: agents:vps
+
+  agents:vps:
+    desc: Restore global Codex and Claude instructions and personal skills.
+    cmds:
+      - bash vps/agents.sh
 
   link:vps:
     desc: Link only the Stow packages that work on Linux.
