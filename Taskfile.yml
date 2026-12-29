@@ -46,12 +46,6 @@ tasks:
         vars:
           # Agents on the host must not be able to control deployments.
           SKIP: "@dokploy/cli"
-      - task: agents:vps
-
-  agents:vps:
-    desc: Restore global Codex and Claude instructions and personal skills.
-    cmds:
-      - bash vps/agents.sh
 
   link:vps:
     desc: Link only the Stow packages that work on Linux.
@@ -59,7 +53,7 @@ tasks:
       - task: _stow
         vars:
           DRY_RUN: "0"
-          STOW_ARGS: git js mise shell terminal
+          STOW_ARGS: agents git js mise shell terminal
 
   link:
     desc: Back up conflicting files and link Stow packages. Pass package names after --.
@@ -191,7 +185,7 @@ tasks:
               mv "$target_path" "$backup_path"
               echo "backed up: $target_path -> $backup_path"
             fi
-          done < <(find "$package_dir" -type f -print0)
+          done < <(find "$package_dir" \( -type f -o -type l \) -print0)
         done
 
         if [ "$dry_run" -eq 1 ]; then

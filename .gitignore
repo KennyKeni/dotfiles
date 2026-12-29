@@ -32,12 +32,12 @@ build/
 # Generated app state.
 **/.config/zed/prompts/
 
-# Codex/agent skill folders must remain normal files in their app-managed
-# locations. Symlinked SKILL.md files are not reliably registered by Codex.
-stow/agents/
 stow/claude/
-
-# This machine globally ignores .codex/ and AGENTS.md, but this repo
-# intentionally tracks the global Codex instructions.
-!stow/codex/.codex/
-!stow/codex/.codex/AGENTS.md
+stow/agents/*
+# Track only the shared instructions inside globally ignored agent folders.
+!stow/agents/.codex/
+!stow/agents/.claude/
+stow/agents/.codex/*
+stow/agents/.claude/*
+!stow/agents/.codex/AGENTS.md
+!stow/agents/.claude/CLAUDE.md

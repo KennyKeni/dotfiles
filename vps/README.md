@@ -20,13 +20,8 @@ Sign in to Claude and Codex from T3 Code under Settings > Providers.
 
 ## Agent setup
 
-The image build and container startup run `task agents:vps`. On first use it
-clones KennyKeni/skills into `~/skills`, links its global instructions for
-Codex and Claude Code, and installs setup-repo and codify-rules globally
-with the skills CLI. The checkout and skill lock stay on the home volume.
-Existing checkouts are never pulled automatically. To update instructions,
-run `git -C ~/skills pull --ff-only` from a clean checkout.
+The image build and startup run `task link:vps` to refresh global instructions
+for Codex and Claude Code. Connect each agent to Notion MCP for personal skills.
+To repair just the instructions, run `cd /opt/dotfiles && task link -- agents`.
 
-If startup reports a conflict or network error, T3 still starts. Review the
-reported path, then run `cd /opt/dotfiles && task agents:vps` to retry.
 Run Dokploy from the management machine. The VPS intentionally skips its CLI.

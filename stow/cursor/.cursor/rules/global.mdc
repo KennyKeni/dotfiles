@@ -18,7 +18,7 @@ This machine uses `mise` for runtime/tool version management. Prefer `mise`-mana
 
 # Skills
 
-All skills must be installed and tracked through `npx skills`. Never install skills manually.
+Use Notion MCP to discover enabled personal skills with `notion-get-enabled-skills`. Keep personal skills in Notion. Use setup-repo and codify-rules only when explicitly requested.
 
 # Git-Excluded Instruction Files
 
