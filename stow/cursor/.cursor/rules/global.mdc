@@ -20,6 +20,8 @@ This machine uses `mise` for runtime/tool version management. Prefer `mise`-mana
 
 Use Notion MCP to discover enabled personal skills with `notion-get-enabled-skills`. Keep personal skills in Notion. Use setup-repo and codify-rules only when explicitly requested.
 
+Follow “Where to save new pages” in the Agent Operating Guide. Reuse existing destinations, pass a verified parent for new pages and skills, and check placement afterward. Put reusable skills under Agent Context → Skills → the matching category and project docs under their project. Ask before creating top-level items.
+
 # Git-Excluded Instruction Files
 
 `AGENTS.md` and `CLAUDE.md` are globally git-excluded on this machine. If a repository should track one of these files, unexclude it per repository.
