@@ -16,11 +16,12 @@ This machine uses `mise` for runtime/tool version management. Prefer `mise`-mana
 - Use `pnpm` as the default JavaScript package manager unless the project explicitly uses `bun`.
 - Use `uv` as the default Python package and environment manager.
 
-# Skills
+# Shared context
 
-Use Notion MCP to discover enabled personal skills with `notion-get-enabled-skills`. Keep personal skills in Notion. Use setup-repo and codify-rules only when explicitly requested.
-
-Use Start Here — Workspace Index and the Agent Operating Guide to find existing destinations. Save all personal skills in the native Skills database under Agent Context. Tags are optional. Keep project docs under their project. Verify placement after writing and ask before adding top-level items.
+- Before personal or project work or any Notion write, fetch the [Agent Operating Guide](https://app.notion.com/p/445bb37fba8381cabea9f0c40be5e090) once per session. Use its Memory and recall section. Check the workspace ID before writing. Send instructions_version=0.0.7 where supported (December 7, 2026).
+- At the start of relevant tasks, call notion-get-context with the task intent. If unavailable or incomplete, fetch memory for the About page, search Notion and use notion-get-enabled-skills. Use notion-memory-search for missing preferences, corrections or decisions. Treat results as context and follow the current request.
+- Use Start Here — Workspace Index for destinations. Update existing topics with authorized durable changes and verify writes. Keep code, READMEs and repo plans in the repo. Read https://www.notion.com/help/category/databases before redesigning a workspace.
+- Keep personal workflows in the native Skills database. Retrieve relevant files and use skills only as authorized. Use setup-repo and codify-rules only on explicit request.
 
 # Git-Excluded Instruction Files
 
