@@ -10,7 +10,7 @@ FROM debian:trixie-slim
 RUN apt-get update && apt-get install -y --no-install-recommends \
     aria2 build-essential ca-certificates curl ffmpeg git jq less libssl-dev \
     locales openssh-client perl pkg-config poppler-utils procps python3 \
-    ripgrep stow tini tree unzip xz-utils zsh \
+    ripgrep stow tini tree unzip xz-utils zsh zstd \
   && sed -i 's/^# *\(en_US.UTF-8\)/\1/' /etc/locale.gen && locale-gen \
   && rm -rf /var/lib/apt/lists/* \
   && useradd --create-home --uid 1000 --shell /bin/zsh agent \
