@@ -20,7 +20,7 @@ This machine uses `mise` for runtime/tool version management. Prefer `mise`-mana
 
 Use Notion MCP to discover enabled personal skills with `notion-get-enabled-skills`. Keep personal skills in Notion. Use setup-repo and codify-rules only when explicitly requested.
 
-Follow “Where to save new pages” in the Agent Operating Guide. Reuse existing destinations, pass a verified parent for new pages and skills, and check placement afterward. Put reusable skills under Agent Context → Skills → the matching category and project docs under their project. Ask before creating top-level items.
+Use Start Here — Workspace Index and the Agent Operating Guide to find existing destinations. Save all personal skills in the native Skills database under Agent Context. Tags are optional. Keep project docs under their project. Verify placement after writing and ask before adding top-level items.
 
 # Git-Excluded Instruction Files
 
