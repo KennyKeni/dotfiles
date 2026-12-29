@@ -41,3 +41,9 @@ stow/agents/.codex/*
 stow/agents/.claude/*
 !stow/agents/.codex/AGENTS.md
 !stow/agents/.claude/CLAUDE.md
+stow/omp/*
+!stow/omp/.omp/
+stow/omp/.omp/*
+!stow/omp/.omp/agent/
+stow/omp/.omp/agent/*
+!stow/omp/.omp/agent/AGENTS.md

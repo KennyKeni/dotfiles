@@ -18,6 +18,8 @@ their real home-relative paths preserved, then Stow symlinks them into
 ## Agent instructions
 
 Run `task link -- agents` to link Codex and Claude Code to one instruction file.
+On macOS, include the OMP variant with `task link -- agents omp`. It also contains
+OMP waiting and AeroSpace testing preferences.
 Stow backs up previous links under `~/.dotfiles-backup` via the task.
 Connect each agent to Notion MCP for personal skills and shared context.
 Keep private links, credentials and installed skill directories out of Git.
