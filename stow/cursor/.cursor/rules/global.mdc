@@ -23,6 +23,8 @@ This machine uses `mise` for runtime/tool version management. Prefer `mise`-mana
 - Use Start Here — Workspace Index for destinations. Update existing topics with authorized durable changes and verify writes. Keep code, READMEs and repo plans in the repo. Read https://www.notion.com/help/category/databases before redesigning a workspace.
 - Keep personal workflows in the native Skills database. Retrieve relevant files and use skills only as authorized. Use setup-repo and codify-rules only on explicit request.
 
+- For repository work, including paper cuts, consult the current GitHub Ticketing Convention linked from the Agent Operating Guide and apply project exceptions.
+
 # Git-Excluded Instruction Files
 
 `AGENTS.md` and `CLAUDE.md` are globally git-excluded on this machine. If a repository should track one of these files, unexclude it per repository.

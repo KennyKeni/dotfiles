@@ -14,7 +14,7 @@
 # Project context
 
 - For configured repos, read the linked Notion project for durable decisions and technical docs. Keep README.md and AGENTS.md minimal. Use ignored .local/ only for temporary work.
-- Use the repo's GitHub Issues and follow the GitHub Ticketing Convention linked from the guide. Ask before creating or connecting a missing GitHub remote.
+- For repository work, including paper cuts, consult the current GitHub Ticketing Convention linked from the Agent Operating Guide and apply project exceptions. Ask before creating or connecting a missing GitHub remote.
 - Keep secrets and private workspace links out of public repos except for the approved guide URL in dotfiles. Respect existing access and ask before changing sharing or deleting data unless already authorized.
 
 # Repositories
