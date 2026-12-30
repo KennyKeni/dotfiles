@@ -47,3 +47,9 @@ stow/omp/.omp/*
 !stow/omp/.omp/agent/
 stow/omp/.omp/agent/*
 !stow/omp/.omp/agent/AGENTS.md
+!stow/agents/.config/
+stow/agents/.config/*
+!stow/agents/.config/opencode/
+stow/agents/.config/opencode/*
+!stow/agents/.config/opencode/AGENTS.md
+!stow/agents/.config/opencode/github-mcp

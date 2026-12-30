@@ -21,7 +21,7 @@ Sign in to Claude and Codex from T3 Code under Settings > Providers.
 ## Agent setup
 
 The image build and startup run `task link:vps` to refresh global instructions
-for Codex and Claude Code. Connect each agent to Notion MCP for personal skills.
+for Codex, Claude Code and OpenCode. Connect each agent to Notion MCP for personal skills.
 To repair just the instructions, run `cd /opt/dotfiles && task link -- agents`.
 
 Run Dokploy from the management machine. The VPS intentionally skips its CLI.

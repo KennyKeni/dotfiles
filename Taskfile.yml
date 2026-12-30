@@ -34,6 +34,8 @@ tasks:
 
         mise install
         task link
+        mise install "github:github/github-mcp-server" "github:anomalyco/opencode"
+        task opencode:mcp
         task pnpm:globals
         BASH
 
@@ -46,6 +48,11 @@ tasks:
         vars:
           # Agents on the host must not be able to control deployments.
           SKIP: "@dokploy/cli"
+
+  opencode:mcp:
+    desc: Add missing OpenCode servers without changing existing entries.
+    cmds:
+      - bash scripts/opencode-mcp.sh
 
   link:vps:
     desc: Link only the Stow packages that work on Linux.
