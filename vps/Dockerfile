@@ -38,7 +38,7 @@ WORKDIR /home/agent
 
 RUN curl -fsSL https://claude.ai/install.sh | HOME=/opt/claude bash \
   && curl -fsSL https://t3.codes/install.sh \
-    | T3CODE_HOME=/opt/t3 T3CODE_INSTALL_BIN_DIR=/opt/t3/bin sh
+    | T3CODE_HOME=/opt/t3 T3CODE_INSTALL_BIN_DIR=/opt/t3/bin T3CODE_CHANNEL=nightly sh
 
 # Installed before the full copy so other dotfile edits reuse this slow layer.
 COPY --chown=agent:agent stow/mise/.config/mise/config.toml /home/agent/.config/mise/config.toml
